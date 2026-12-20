@@ -68,6 +68,5 @@ Monitor pilot results through weekly ABV, items per basket, transaction volume, 
 - [Written report](4.%20Project%20Presentation/Leroala_K_FreshMart_Written_Report.pdf)
 - [Executive presentation](4.%20Project%20Presentation/Leroala_K_FreshMart_Executive_Presentation.pptx)
 
-For instructions to run the notebook locally or in Databricks, see the [Data Processing guide](3.%20Data%20Processing/README.md).
 
 **Data acknowledgement:** BrightLearn Data & AI Academy provided the FreshMart case study, representative dataset and data dictionary for educational use.
