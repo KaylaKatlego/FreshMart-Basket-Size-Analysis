@@ -2,7 +2,7 @@
 
 **Author:** Katlego Leroala  
 **Programme:** BrightLearn Data & AI Academy  
-**Analysis period:** January–December 2025  
+**Analysis period:** January-December 2025  
 **Tools:** Python, pandas, NumPy, Matplotlib, Seaborn and Databricks
 
 ## Project overview
